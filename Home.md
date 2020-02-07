@@ -1,6 +1,6 @@
 # Features MVP
 - responsive
-- drag drop
+- drag drop (drop behaviour tbc)
 - icons and sequence adjacent to events
 - text on events
   -  hiding text when no room
@@ -16,4 +16,4 @@
   -  per event
 - override styles with css 
 - zIndex (driving)
-- drop behaviour tbc
+
